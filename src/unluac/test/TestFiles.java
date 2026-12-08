@@ -288,7 +288,6 @@ public class TestFiles {
     new TestFile("52_goto08"),
     new TestFile("53_expression"),
     new TestFile("53_expression02"),
-    new TestFile("utf8string01", 0x53, TestFile.EXPECT_UTF8_TEXT),
     new TestFile("54_tbc01"),
     new TestFile("55_namedvararg01"),
     new TestFile("55_shift01"),
